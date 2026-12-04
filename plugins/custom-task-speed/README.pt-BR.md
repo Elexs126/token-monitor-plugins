@@ -12,15 +12,15 @@ Em **Configurações → Plugins → Instalar de arquivo**, importe a pasta comp
 
 ## Visualizações e widgets
 
-- **Task speeds** (`page`, `home`, sugerido em `page`): exibe a velocidade média de saída (`tokens de saída ÷ tempo de execução`, incluindo esperas de ferramentas e excluindo o tempo ocioso do usuário) para a tarefa atual, conversa atual ou todas as conversas, com filtro por modelo.
+- **Task speeds** (`page`, `home`, sugerido em `page`): exibe a velocidade média de saída (`tokens de saída ÷ tempo de execução`, incluindo esperas de ferramentas e excluindo o tempo ocioso do usuário) para a tarefa atual, conversa atual ou todas as conversas, com filtro por modelo e ajuste de contraste escuro para menus `<select>` no Linux (restrito ao painel do plugin).
 - **Active App Icon (White)** (`tray`): ícone branco que alterna automaticamente entre Codex e Antigravity conforme a atividade local mais recente.
-- **Active Context Usage** (`tray`): indicador circular em tempo real com percentual e contagem compacta `usado/limite` da conversa principal ativa.
+- **Active Context Usage** (`tray`): indicador circular em tempo real com percentual e contagem compacta `usado/limite` da conversa principal ativa (muda para âmbar em `≥70%` e vermelho em `≥85%`, ignorando subagentes).
 - **Codex Task Speed (White)**, **Antigravity Task Speed (White)** e **Codex + Antigravity Speed (White)** (`tray`): indicadores de velocidade em branco puro para a bandeja / bolha flutuante.
 - **Antigravity Subagent Names** (`main.session.content`, `decorate`): exibe o nome de papel registrado para sessões de subagentes do Antigravity.
 
 ## Configurações
 
-- **Auto-switch Floating Bubble layout** (padrão: desativado): quando ativado, o backend atualiza automaticamente o layout personalizado da bolha flutuante do Token Monitor para acompanhar a ferramenta mais recentemente ativa (Antigravity ou Codex).
+- **Auto-switch Floating Bubble layout** (padrão: desativado): quando ativado, o backend atualiza automaticamente o layout personalizado da bolha flutuante do Token Monitor para um layout compacto de 3 partes (**ícone da ferramenta ativa + cota · anel de contexto em tempo real · taxa de saída ao vivo**) acompanhando a ferramenta mais recentemente ativa (Antigravity ou Codex).
 
 A interface suporta inglês, chinês tradicional e chinês simplificado; outros idiomas do aplicativo usam inglês.
 

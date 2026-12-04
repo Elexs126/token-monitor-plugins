@@ -12,15 +12,15 @@ Codex와 Antigravity의 작업 평균 출력 속도(tok/s)를 측정하고, Toke
 
 ## 보기 및 위젯
 
-- **Task speeds** (`page`, `home`, 기본 제안: `page`): 현재 작업, 현재 대화, 전체 대화의 평균 출력 속도(`출력 토큰 ÷ 실행 시간`, 도구 대기 포함·사용자 유휴 시간 제외)와 모델별 필터를 제공합니다.
+- **Task speeds** (`page`, `home`, 기본 제안: `page`): 현재 작업, 현재 대화, 전체 대화의 평균 출력 속도(`출력 토큰 ÷ 실행 시간`, 도구 대기 포함·사용자 유휴 시간 제외)와 모델별 필터를 제공하며, 패널 내부 Linux `<select>` 드롭다운의 다크 테마 대비 보정을 포함합니다.
 - **Active App Icon (White)** (`tray`): 최근 로컬 활동에 따라 Codex와 Antigravity 흰색 배지 아이콘을 자동 전환합니다.
-- **Active Context Usage** (`tray`): 활성 메인 대화의 컨텍스트 창 사용률 링과 `사용량/한도` 표시를 실시간으로 제공합니다.
+- **Active Context Usage** (`tray`): 활성 메인 대화의 컨텍스트 창 사용률 링과 `사용량/한도` 표시를 실시간으로 제공합니다(`≥70%` 노란색 주의, `≥85%` 빨간색 경고 색상 전환, 서브에이전트 제외).
 - **Codex Task Speed (White)**, **Antigravity Task Speed (White)**, **Codex + Antigravity Speed (White)** (`tray`): 트레이 및 플로팅 버블용 흰색 속도 표시 위젯입니다.
 - **Antigravity Subagent Names** (`main.session.content`, `decorate`): Antigravity 서브에이전트 세션에 기록된 역할 이름을 표시합니다.
 
 ## 설정
 
-- **Auto-switch Floating Bubble layout** (기본값: 꺼짐): 켜면 백엔드가 최근 활성 도구(Antigravity 또는 Codex)에 맞춰 Token Monitor의 사용자 지정 플로팅 버블 레이아웃을 자동으로 전환합니다.
+- **Auto-switch Floating Bubble layout** (기본값: 꺼짐): 켜면 백엔드가 최근 활성 도구(Antigravity 또는 Codex)에 맞춰 Token Monitor의 사용자 지정 플로팅 버블을 **활성 도구 아이콘 + 할당량 · 실시간 컨텍스트 링 · 실시간 출력 속도**의 3단 레이아웃으로 자동 전환합니다.
 
 UI는 영어, 중국어 번체, 중국어 간체를 지원하며 그 외 언어에서는 영어를 사용합니다.
 

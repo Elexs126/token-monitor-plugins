@@ -12,9 +12,9 @@ Import the complete plugin folder or `.tmplugin` through **Settings → Plugins 
 
 ## Views
 
-- **Task speeds** (`page`, `home`, suggested on `page`): shows average output speed (`output tokens ÷ execution time`, including tool waits and excluding user idle time) for the current task, current conversation, or all conversations, with per-model filtering.
+- **Task speeds** (`page`, `home`, suggested on `page`): shows average output speed (`output tokens ÷ execution time`, including tool waits and excluding user idle time) for the current task, current conversation, or all conversations, with per-model filtering and a scoped dark-theme `<select>` dropdown contrast fix for Linux.
 - **Active App Icon (White)** (`tray`): compact white-rounded-badge icon that automatically switches between Codex and Antigravity based on recent local activity.
-- **Active Context Usage** (`tray`): live context-window ring gauge with percentage and compact `used/limit` token readout (handles Antigravity post-compaction checkpoints and excludes subagent threads).
+- **Active Context Usage** (`tray`): live context-window ring gauge with percentage and compact `used/limit` token readout (switches color to amber at `≥70%` and red at `≥85%`, handles Antigravity post-compaction checkpoints, and excludes subagent threads).
 - **Codex Task Speed (White)**, **Antigravity Task Speed (White)**, **Codex + Antigravity Speed (White)** (`tray`): pure-white task speed readouts for Floating Bubble / Tray layouts.
 - **Antigravity Subagent Names** (`main.session.content`, `decorate`): replaces generic Antigravity subagent session labels in the Sessions view with their recorded role names.
 
@@ -22,7 +22,7 @@ First install suggests the main **Task speeds** page only; Tray / Floating Bubbl
 
 ## Settings
 
-- **Auto-switch Floating Bubble layout** (default: off): when enabled, the backend automatically updates Token Monitor's custom Floating Bubble layout (`floatingBubbleContent` / `floatingBubbleCustomLayout`) to follow the most recently active tool (Antigravity or Codex). Leave it off if you prefer to arrange bubble items manually.
+- **Auto-switch Floating Bubble layout** (default: off): when enabled, the backend automatically updates Token Monitor's custom Floating Bubble layout (`floatingBubbleContent` / `floatingBubbleCustomLayout`) into a compact 3-part strip (**active tool icon + quota · live context ring · live token rate**) following the most recently active tool (Antigravity or Codex). Leave it off if you prefer to arrange bubble items manually.
 
 The interface supports English, Traditional Chinese and Simplified Chinese; other app languages use English.
 

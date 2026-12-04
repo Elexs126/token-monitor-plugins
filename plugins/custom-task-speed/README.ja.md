@@ -12,15 +12,15 @@ Codex と Antigravity のタスク平均出力速度（tok/s）を集計し、To
 
 ## ビューとウィジェット
 
-- **Task speeds**（`page`、`home`、初回推奨：`page`）：現在のタスク・現在の会話・全会話の平均出力速度（出力トークン ÷ 実行時間。ツール待機を含み、ユーザーの待機時間は除外）とモデル別フィルターを表示します。
+- **Task speeds**（`page`、`home`、初回推奨：`page`）：現在のタスク・現在の会話・全会話の平均出力速度（出力トークン ÷ 実行時間。ツール待機を含み、ユーザーの待機時間は除外）とモデル別フィルターを表示し、パネル内限定で Linux の `<select>` ドロップダウン暗色コントラスト補正も備えます。
 - **Active App Icon (White)**（`tray`）：直近のローカル活動に応じて Codex / Antigravity の白背景アイコンを自動切替します。
-- **Active Context Usage**（`tray`）：現在アクティブなメイン会話のコンテキスト使用率リングと `使用量/上限` をリアルタイム表示します。
+- **Active Context Usage**（`tray`）：現在アクティブなメイン会話のコンテキスト使用率リングと `使用量/上限` をリアルタイム表示します（`≥70%` で黄、`≥85%` で赤に変化し、サブエージェントは除外）。
 - **Codex Task Speed (White)**、**Antigravity Task Speed (White)**、**Codex + Antigravity Speed (White)**（`tray`）：トレイ／フローティングバブル向けの白文字速度表示ウィジェット。
 - **Antigravity Subagent Names**（`main.session.content`、`decorate`）：Antigravity サブエージェントセッションの既定ラベルを記録されたロール名に置き換えます。
 
 ## 設定
 
-- **Auto-switch Floating Bubble layout**（デフォルト：オフ）：有効にすると、バックエンドが直近アクティブなツール（Antigravity または Codex）に合わせて Token Monitor のカスタムフローティングバブル構成を自動切替します。
+- **Auto-switch Floating Bubble layout**（デフォルト：オフ）：有効にすると、バックエンドが直近アクティブなツール（Antigravity または Codex）に合わせて、Token Monitor のカスタムフローティングバブルを **「アクティブツールアイコン＋クォータ · コンテキストリング · リアルタイム出力速度」** の 3 セクション構成へ自動切替します。
 
 UI は英語・繁体字中国語・簡体字中国語に対応し、その他の言語では英語を表示します。
 
